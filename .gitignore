@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+data/vector_store/
+data/uploads/
+.pytest_cache/
+venv/
+.vscode/
+*.egg-info/
+dist/
+build/
